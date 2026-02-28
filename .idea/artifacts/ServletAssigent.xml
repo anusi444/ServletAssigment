@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="war" build-on-make="true" name="ServletAssigent">
+    <output-path>$PROJECT_DIR$/out/artifacts/ServletAssigent</output-path>
+    <root id="archive" name="ServletAssigent.war" />
+  </artifact>
+</component>

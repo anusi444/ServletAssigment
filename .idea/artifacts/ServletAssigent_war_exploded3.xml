@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="ServletAssigent:war exploded3">
+    <output-path>$PROJECT_DIR$/out/artifacts/ServletAssigent_war_exploded3</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="ServletAssigent" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="ServletAssigent/web/Web" />
+    </root>
+  </artifact>
+</component>
